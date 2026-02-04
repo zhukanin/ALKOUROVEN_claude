@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Что подарить мужчине, у которого всё есть? Алкоуровень — оригинальный подарок, который удивит даже самого искушенного получателя.">
+    <title>Что подарить мужчине, у которого всё есть? — Алкоуровень</title>
+    <link rel="shortcut icon" href="assets/images/200.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter Tight', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo img {
+            height: 48px;
+        }
+        .logo-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: #333;
+            text-decoration: none;
+        }
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+        }
+        .btn-danger {
+            background: #eec900;
+            color: white;
+        }
+        .btn-secondary {
+            background: #25D366;
+            color: white;
+        }
+        .btn-info {
+            background: #0088cc;
+            color: white;
+        }
+        .hero {
+            min-height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/images/chto-podarit-muzhchine-u-kotorogo-vsyo-est.png') center/cover;
+            display: flex;
+            align-items: center;
+            margin-top: 80px;
+            color: white;
+        }
+        section {
+            padding: 60px 0;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        }
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        .content p {
+            margin-bottom: 20px;
+            text-align: justify;
+            text-indent: 2em;
+        }
+        .problem {
+            background: #fff3cd;
+            padding: 40px;
+            border-left: 5px solid #ffc107;
+            margin: 40px 0;
+        }
+        .problem h3 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+        .solution {
+            background: linear-gradient(135deg, #464451 0%, #212529 100%);
+            color: white;
+        }
+        .advantages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .advantage-card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .advantage-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        .reasons {
+            background: #f8f9fa;
+        }
+        .reasons-list {
+            display: grid;
+            gap: 20px;
+            margin-top: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .reason-item {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #b8860b;
+        }
+        .reason-item h3 {
+            color: #b8860b;
+            margin-bottom: 10px;
+        }
+        .cta {
+            background: #007bff;
+            color: white;
+            text-align: center;
+        }
+		.cta-section {
+            background: #007bff;
+            color: white;
+        }
+		.cta-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+		.notice {
+            background: #fff3cd;
+            padding: 30px;
+            margin: 40px 0;
+            border-left: 4px solid #ffc107;	
+        }
+        footer {
+            background: #212529;
+            color: white;
+            padding: 60px 0 20px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        footer h5 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+        footer ul {
+            list-style: none;
+        }
+        footer a {
+            color: #6c757d;
+            text-decoration: none;
+        }
+        footer a:hover {
+            color: white;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #495057;
+            color: #6c757d;
+        }
+		.gallery {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 20px;
+			margin-top: 40px;
+		}
+
+		@media (max-width: 768px) {
+			.gallery {
+				grid-template-columns: repeat(2, 1fr);
+			}
+		}
+
+		@media (max-width: 480px) {
+			.gallery {
+				grid-template-columns: 1fr;
+			}
+		}
+        .gallery-item {
+            text-align: center;
+        }
+        .gallery-item img {
+            width: 100%;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+        .gallery-item h5 {
+            margin-top: 10px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/images/200.png" alt="Мастерская Ваша буква">
+                </a>
+                <a href="index.html" class="logo-text">Подарок для мужчины</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#pricing">Цены</a></li>
+                <li><a href="idea_podarka_dlya_muzhchin.html">Галерея</a></li>
+                <li><a href="idea_podarka_dlya_muzhchin.html#надписи">Надписи</a></li>
+            </ul>
+            <a href="https://t.me/vashabukva63" class="btn btn-danger">Написать в Телеграм</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="container">
+            <h1>Подарок тому, у кого всё есть</h1>
+        </div>
+    </div>
+
+    <section class="container">
+        <div class="problem">
+            <h3>Проблема знакома?</h3>
+            <p>У мужчины есть всё: гаджеты, одежда, инструменты, хобби. Он может сам купить себе что угодно. Стандартные подарки кажутся банальными, а необычные — слишком рискованными. Что же подарить человеку, который ни в чем не нуждается?</p>
+        </div>
+        <div class="content">
+            <h1>Что подарить мужчине, у которого всё есть?</h1>
+            <p>Когда у человека есть всё необходимое, важен не сам предмет, а его смысл, эмоция, которую он вызывает. Алкоуровень — это не просто вещь, это концепция, история, которую можно рассказать.</p>
+            <p>Это подарок-символ: «Будь всегда на уровне» — фраза с глубоким смыслом. Она про баланс, достоинство, профессионализм. Такой подарок не положат в дальний угол, потому что он несет идею, которая резонирует с получателем.</p>
+            <p>Алкоуровень сочетает в себе противоположности: это и рабочий инструмент, и арт-объект; и юмор, и серьезность; и простота, и изысканность. Именно такие вещи ценят люди, у которых «всё есть» — они ищут необычное в обычном.</p>
+        </div>
+    </section>
+
+    <section class="solution">
+        <div class="container">
+            <h2 style="text-align: center;">Почему алкоуровень — идеальное решение?</h2>
+            <div class="advantages">
+                <div class="advantage-card">
+                    <h3>Уникальность</h3>
+                    <p>У него точно нет такого подарка. Это авторская работа, которую невозможно купить в обычном магазине.</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Смысл</h3>
+                    <p>Подарок несет послание: ты всегда держишь планку, ты человек с принципами, ты на уровне.</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Качество</h3>
+                    <p>Человек, у которого всё есть, ценит качество. Массив бука, ручная работа, немецкое масло — всё на высшем уровне.</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Персонализация</h3>
+                    <p>Именная гравировка делает подарок личным, показывает, что вы потратили время на выбор.</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>История</h3>
+                    <p>Это подарок, о котором будет что рассказать. Он вызовет разговор, интерес гостей.</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Функциональность</h3>
+                    <p>Это не пылесборник. Алкоуровень можно использовать, он украсит интерьер, станет частью домашнего бара.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reasons">
+        <div class="container">
+            <h2 style="text-align: center;">Кому особенно подойдет такой подарок?</h2>
+            <div class="reasons-list">
+                <div class="reason-item">
+                    <h3>Успешным бизнесменам</h3>
+                    <p>Для тех, кто ценит символизм и качество исполнения. Алкоуровень подчеркнет их статус.</p>
+                </div>
+                <div class="reason-item">
+                    <h3>Коллекционерам</h3>
+                    <p>Это эксклюзивная вещь ручной работы, которая станет изюминкой любой коллекции.</p>
+                </div>
+                <div class="reason-item">
+                    <h3>Людям с юмором</h3>
+                    <p>Игра слов «будь на уровне» в сочетании со строительным уровнем — это остроумно.</p>
+                </div>
+                <div class="reason-item">
+                    <h3>Ценителям ручной работы</h3>
+                    <p>Для тех, кто понимает разницу между массовой продукцией и авторским изделием.</p>
+                </div>
+                <div class="reason-item">
+                    <h3>Мужчинам с мастерской</h3>
+                    <p>Для тех, кто любит работать руками — подарок будет в тему и вызовет приятные ассоциации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 style="text-align: center;">Как сделать подарок еще более личным?</h2>
+        <div class="content">
+            <p>Добавьте персональную гравировку, которая отразит вашу связь с получателем:</p>
+            <ul style="margin-left: 2em; margin-bottom: 20px;">
+                <li>Имя и памятную фразу между вами</li>
+                <li>Дату важного события в его жизни</li>
+                <li>Цитату, которая его вдохновляет</li>
+                <li>Профессиональный девиз или звание</li>
+                <li>Шуточную надпись, понятную только вам двоим</li>
+            </ul>
+            <p>Выберите элитный алкоголь для комплектации: односолодовый виски, выдержанный коньяк, премиум-ром — напиток, который он действительно оценит.</p>
+        </div>
+    </section>
+
+    <section class="cta-section" style="background: #212529; color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="cta-grid">
+                <div>
+                    <h3>АВТОРСКИЙ ПОДАРОК ДЛЯ МУЖЧИН С ХАРАКТЕРОМ</h3>
+                    <p>Мы создаем алкоуровни в собственной мастерской, используя массив бука. Это дерево славится своей прочностью и красивой текстурой, которую мы подчеркиваем обработкой маслом. Длина изделия — 56 см. В центре расположена ниша под сувенирную бутылку объемом 50 мл. Это не просто предмет интерьера, а символ фразы «Будь всегда на уровне».</p>
+                </div>
+                <div>
+                    <h2>Как заказать?</h2>
+                    <p>Просто напишите нам в WhatsApp или Телеграм, и мы с вами обсудим надпись, бутылочку, и рассчитаем стоимость доставки в Ваш город.</p>
+                    <div class="buttons">
+                        <a href="https://wa.me/79053005216" target="blanc" class="btn btn-secondary">Чат в WhatsApp</a>
+                        <a href="https://t.me/+89053005216" target="blanc" class="btn btn-info">Чат в Telegram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	<section class="container">
+        <h2>Кому подарить алкоуровень?</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <a href="chto_podarit_na_yubiley.html">
+                    <img src="assets/images/chto-podarit-na-iubilei-muzhchine.png" alt="На юбилей">
+                </a>
+                <h5>На юбилей</h5>
+            </div>
+            <div class="gallery-item">
+                <a href="podarok_na_23_fevralya.html">
+                    <img src="assets/images/chto-podarit-muzhchine-na-23-fevralia.png" alt="На 23 февраля">
+                </a>
+                <h5>На 23 февраля</h5>
+            </div>
+            <div class="gallery-item">
+                <a href="Chto_podarit_stroitelyu.html">
+                    <img src="assets/images/chto-podarit-stroiteliu.png" alt="Строителю">
+                </a>
+                <h5>Строителю</h5>
+            </div>
+            <div class="gallery-item">
+                <a href="podarok_tomu_u_kogo_vse_est.html">
+                    <img src="assets/images/chto-podarit-muzhchine-u-kotorogo-vsyo-est.png" alt="Тому у кого всё есть">
+                </a>
+                <h5>Тому у кого всё есть</h5>
+            </div>
+            <div class="gallery-item">
+                <a href="index.html">
+                    <img src="assets/images/chto-podarit-muzhchine-podarok-s-iumorom-nebanalno-1.png" alt="Настоящему мужику">
+                </a>
+                <h5>Настоящему мужику</h5>
+            </div>
+            <div class="gallery-item">
+                <a href="Korporativniy_podarok_muzhchinam.html">
+                    <img src="assets/images/2.jpeg" alt="Корпоративные подарки">
+                </a>
+                <h5>Корпоративные подарки</h5>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="notice">
+            <strong>Данный сайт не является интернет-магазином алкогольной продукции. Мы реализуем столярные изделия ручной работы. Сувенирная бутылка (50 мл) предоставляется бесплатно в качестве декоративного элемента комплектации по просьбе заказчика. Указанная стоимость включает в себя материалы, работу мастера и персонализацию (гравировку).</strong>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container" style="background: #212529; color: white; padding: 60px 0;">
+            <div class="footer-grid">
+                <div>
+                    <h5>Мастерская "Ваша буква"</h5>
+                    <ul>
+                        <li><a href="idea_podarka_dlya_muzhchin.html">Галерея</a></li>
+                        <li><a href="Korporativniy_podarok_muzhchinam.html">Корпоративные подарки</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Праздники</h5>
+                    <ul>
+                        <li><a href="index.html">День рождения</a></li>
+                        <li><a href="podarok_na_23_fevralya.html">23 февраля</a></li>
+                        <li><a href="Chto_podarit_stroitelyu.html">День строителя</a></li>
+                        <li><a href="chto_podarit_na_yubiley.html">Юбилей</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Кому дарить</h5>
+                    <ul>
+                        <li><a href="Chto_podarit_stroitelyu.html">Строителям и инженерам</a></li>
+                        <li><a href="idea_podarka_dlya_muzhchin.html">Механикам и мастерам</a></li>
+                        <li><a href="podarok_na_23_fevralya.html">Офицерам и госслужащим</a></li>
+                        <li><a href="chto_podarit_na_yubiley.html">Юбилярам (40, 50, 60 лет)</a></li>
+                        <li><a href="podarok_tomu_u_kogo_vse_est.html">Тем, у кого «уже всё есть»</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>ИП Жуканин Петр Владимирович</h5>
+                    <ul>
+                        <li>ИНН 63190104626</li>
+                        <li>Самара, Алма-атинская, 14, Офис 14</li>
+                        <li>89053005216</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="buttons">
+                <a href="https://t.me/vashabukva63" class="btn btn-info">Чат в Telegram</a>
+                <a href="https://wa.me/79053005216" class="btn btn-secondary">Чат в WhatsApp</a>
+            </div>
+            <div class="copyright">
+                <p>© Copyright 2026 Мастерская мужских подарков "Ваша буква" Самара</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
